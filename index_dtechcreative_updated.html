@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="DTECHCREATIVE.COM — layanan desain kreatif dan editing video.">
+<title>DTECHCREATIVE.COM | Creative Design Studio</title>
+<style>
+:root{--blue:#2563eb;--navy:#0b1220;--ink:#172033;--muted:#64748b;--line:#e5eaf2;--bg:#f7f9fc}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,Arial,sans-serif;color:var(--ink);background:#fff;line-height:1.6}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+header{position:sticky;top:0;z-index:5;background:#ffffffed;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:900;letter-spacing:.4px}.mark{width:38px;height:38px;border-radius:12px;background:var(--navy);display:grid;place-items:center;color:white;font-weight:900;font-size:21px;box-shadow:0 6px 18px #0b122033}
+.links{display:flex;gap:22px;font-size:14px;color:#475569}.links a:hover{color:var(--blue)}
+.btn{display:inline-block;padding:12px 18px;border-radius:12px;background:var(--blue);color:white;font-weight:700;font-size:14px;border:0;cursor:pointer}.btn.dark{background:var(--navy)}.btn.light{background:#eff5ff;color:var(--blue)}
+.hero{padding:82px 0 72px;background:radial-gradient(circle at 82% 28%,#dce9ff 0,transparent 30%),linear-gradient(120deg,#f8fbff,#eef4ff)}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center}.eyebrow{display:inline-block;padding:6px 12px;border-radius:30px;background:#e4edff;color:#1d4ed8;font-size:12px;font-weight:800}
+h1{font-size:clamp(38px,6vw,66px);line-height:1.04;letter-spacing:-2px;margin:18px 0}.blue{color:var(--blue)}.lead{max-width:560px;color:#536176;font-size:18px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}
+.hero-art{min-height:290px;border-radius:30px;background:linear-gradient(145deg,#101827,#1e40af);display:grid;place-items:center;position:relative;overflow:hidden;color:#fff;box-shadow:0 24px 55px #173b7b33}
+.hero-art:before,.hero-art:after{content:"";position:absolute;border:1px solid #ffffff45;border-radius:50%;width:280px;height:280px}.hero-art:after{width:370px;height:370px}
+.hero-logo{font-size:104px;font-weight:1000;letter-spacing:-12px;text-shadow:0 12px 30px #0008;z-index:1}.hero-caption{position:absolute;bottom:25px;letter-spacing:4px;font-size:12px;color:#dbeafe}
+section{padding:72px 0}.section-head{text-align:center;max-width:650px;margin:0 auto 35px}.section-head h2{font-size:34px;line-height:1.2;margin:0 0 10px}.section-head p{color:var(--muted);margin:0}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{border:1px solid var(--line);border-radius:20px;padding:24px;background:#fff;box-shadow:0 8px 24px #0f172a08}
+.icon{width:44px;height:44px;border-radius:13px;background:#eaf1ff;color:var(--blue);display:grid;place-items:center;font-size:21px;font-weight:900}.card h3{margin:15px 0 6px}.card p{margin:0;color:var(--muted);font-size:14px}.price{font-size:23px;font-weight:900;margin-top:15px}
+.price-list{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.price-card{border:1px solid var(--line);border-radius:20px;padding:24px}.price-card h3{margin:0 0 8px}.price-card .amount{font-size:26px;font-weight:900;color:var(--blue)}.price-card ul{padding-left:19px;color:var(--muted);font-size:14px}
+.portfolio{background:var(--bg)}.portfolio-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.sample{border-radius:20px;overflow:hidden;border:1px solid var(--line);background:white}.sample-art{height:190px;display:flex;align-items:center;justify-content:center;text-align:center;padding:20px;color:white;font-weight:900;font-size:26px;line-height:1.1;letter-spacing:1px}.sample:nth-child(1) .sample-art{background:linear-gradient(135deg,#111827,#2563eb)}.sample:nth-child(2) .sample-art{background:linear-gradient(135deg,#0f172a,#0e7490)}.sample:nth-child(3) .sample-art{background:linear-gradient(135deg,#312e81,#9333ea)}.sample-info{padding:16px}.sample-info small{color:var(--muted)}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center}.about-panel{background:#f0f5ff;border-radius:24px;padding:30px}.checks{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:20px}.check{background:white;border:1px solid var(--line);border-radius:12px;padding:13px;font-size:14px;font-weight:700}
+.order{background:var(--navy);color:white}.order .section-head p{color:#cbd5e1}.form{max-width:720px;margin:auto;background:white;color:var(--ink);padding:26px;border-radius:20px;display:grid;grid-template-columns:1fr 1fr;gap:14px}
+label{font-size:13px;font-weight:700;display:block;margin-bottom:6px}input,select,textarea{width:100%;padding:12px;border:1px solid #dbe2ec;border-radius:10px;font:inherit;font-size:14px}textarea{min-height:100px;resize:vertical}.full{grid-column:1/-1}.form-note{font-size:12px;color:#64748b;margin:0}
+.contact-row{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}
+footer{background:#070d18;color:#cbd5e1;padding:30px 0;font-size:13px}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.foot strong{color:white}
+@media(max-width:760px){.links{display:none}.hero{padding:58px 0}.hero-grid,.about-grid{grid-template-columns:1fr}.hero-art{min-height:220px}.grid,.price-list,.portfolio-grid{grid-template-columns:1fr}.form{grid-template-columns:1fr}.full{grid-column:auto}section{padding:55px 0}.section-head h2{font-size:29px}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+<a class="brand" href="#home"><span class="mark">D</span><span>DTECHCREATIVE.COM</span></a>
+<div class="links"><a href="#home">Beranda</a><a href="#layanan">Layanan</a><a href="#harga">Harga</a><a href="#portofolio">Portofolio</a><a href="#tentang">Tentang</a><a href="#pesan">Pemesanan</a></div>
+<a class="btn" href="https://wa.me/6289530788158" target="_blank" rel="noopener">Hubungi Kami</a>
+</nav></div></header>
+<main>
+<section class="hero" id="home"><div class="wrap hero-grid">
+<div><span class="eyebrow">DESIGN • CREATE • INSPIRE</span><h1>Ide Kreatif,<br><span class="blue">Visual Menarik.</span></h1>
+<p class="lead">DTECHCREATIVE.COM membantu kebutuhan desain dan editing dengan tampilan modern, komunikasi yang mudah, dan proses yang jelas.</p>
+<div class="actions"><a class="btn dark" href="#pesan">Pesan Sekarang ↗</a><a class="btn light" href="#portofolio">Lihat Portofolio</a></div></div>
+<div class="hero-art"><div class="hero-logo">D</div><div class="hero-caption">DTECHCREATIVE.COM</div></div>
+</div></section>
+<section id="layanan"><div class="wrap"><div class="section-head"><h2>Layanan Kami</h2><p>Pilihan layanan kreatif untuk kebutuhan personal, sekolah, maupun usaha.</p></div>
+<div class="grid">
+<div class="card"><div class="icon">✦</div><h3>Basic Design</h3><p>Desain sederhana sesuai kebutuhan dan arahan kamu.</p><div class="price">Mulai Rp15.000</div></div>
+<div class="card"><div class="icon">▦</div><h3>Social Pack</h3><p>Paket 5 desain konten untuk feed atau story media sosial.</p><div class="price">Rp75.000</div></div>
+<div class="card"><div class="icon">▶</div><h3>Video Editing</h3><p>Editing video pendek dengan teks dan musik yang sesuai.</p><div class="price">Mulai Rp25.000</div></div>
+</div></div></section>
+<section id="harga" style="background:#f8fafc"><div class="wrap"><div class="section-head"><h2>Daftar Harga</h2><p>Harga transparan. Kebutuhan khusus dapat dibicarakan terlebih dahulu.</p></div>
+<div class="price-list">
+<div class="price-card"><h3>Basic Design</h3><div class="amount">Mulai Rp15.000</div><ul><li>1 desain sederhana</li><li>File JPG/PNG</li><li>1 revisi ringan</li><li>Estimasi 1–2 hari</li></ul></div>
+<div class="price-card"><h3>Social Pack</h3><div class="amount">Rp75.000</div><ul><li>5 desain konten sederhana</li><li>Format feed/story</li><li>2 revisi ringan</li></ul></div>
+<div class="price-card"><h3>Video Editing</h3><div class="amount">Mulai Rp25.000</div><ul><li>Video pendek hingga 30 detik</li><li>Potong klip dan teks dasar</li><li>Musik berizin</li><li>1 revisi ringan</li></ul></div>
+</div></div></section>
+<section class="portfolio" id="portofolio"><div class="wrap"><div class="section-head"><h2>Portofolio Konsep</h2><p>Berikut contoh konsep visual untuk menunjukkan arah gaya desain. Ini adalah contoh, bukan proyek pelanggan.</p></div>
+<div class="portfolio-grid">
+<div class="sample"><div class="sample-art">YOUR<br>BRAND<br>YOUR STORY</div><div class="sample-info"><strong>Konsep Branding</strong><br><small>Eksplorasi identitas visual</small></div></div>
+<div class="sample"><div class="sample-art">MOVE<br>WITH<br>PASSION</div><div class="sample-info"><strong>Konsep Konten Sosial</strong><br><small>Desain promosi media sosial</small></div></div>
+<div class="sample"><div class="sample-art">MAKE<br>IT<br>HAPPEN</div><div class="sample-info"><strong>Konsep Poster</strong><br><small>Poster promosi bergaya modern</small></div></div>
+</div></div></section>
+<section id="tentang"><div class="wrap about-grid"><div><span class="eyebrow">KENALAN DENGAN KAMI</span><h2 style="font-size:34px;line-height:1.2">Kreativitas untuk setiap ide.</h2><p style="color:var(--muted)">DTECHCREATIVE.COM adalah layanan kreatif yang berfokus pada desain visual dan editing. Kami ingin membantu setiap ide tampil lebih menarik melalui desain yang rapi dan komunikasi yang mudah.</p><a class="btn" href="#pesan">Mulai Konsultasi</a></div>
+<div class="about-panel"><h3>Komitmen Kami</h3><div class="checks"><div class="check">✓ Komunikasi jelas</div><div class="check">✓ Desain sesuai brief</div><div class="check">✓ Harga transparan</div><div class="check">✓ Revisi sesuai paket</div></div></div></div></section>
+<section class="order" id="pesan"><div class="wrap"><div class="section-head"><h2>Mulai Pesanan Kamu</h2><p>Isi detail singkat berikut. Pesanan akan diteruskan ke WhatsApp untuk konfirmasi.</p></div>
+<form class="form" id="orderForm">
+<div><label for="nama">Nama</label><input id="nama" required placeholder="Nama kamu"></div>
+<div><label for="layananPilihan">Pilih layanan</label><select id="layananPilihan"><option>Basic Design</option><option>Social Pack</option><option>Video Editing</option><option>Lainnya / Konsultasi</option></select></div>
+<div class="full"><label for="detail">Detail kebutuhan</label><textarea id="detail" required placeholder="Ceritakan desain atau video yang kamu butuhkan..."></textarea></div>
+<div class="full"><button class="btn dark" type="submit">Kirim detail ke WhatsApp ↗</button></div>
+<p class="form-note full">Dengan menekan tombol, WhatsApp akan terbuka dengan pesan yang sudah disiapkan. Pesanan belum dianggap terkonfirmasi sampai dibalas.</p>
+</form></div></section>
+<section><div class="wrap"><div class="section-head"><h2>Siap Mulai Berkolaborasi?</h2><p>Hubungi kami melalui kanal resmi berikut.</p></div><div class="contact-row"><a class="btn" href="https://wa.me/6289530788158" target="_blank" rel="noopener">WhatsApp</a><a class="btn dark" href="https://www.instagram.com/d.techcreative/" target="_blank" rel="noopener">Instagram @d.techcreative</a></div></div></section>
+</main>
+<footer><div class="wrap foot"><div><strong>DTECHCREATIVE.COM</strong><br>Design Today, Inspire Tomorrow.</div><div>© 2026 DTECHCREATIVE.COM. All rights reserved.</div></div></footer>
+<script>
+document.getElementById('orderForm').addEventListener('submit',function(e){
+ e.preventDefault();
+ const nama=document.getElementById('nama').value.trim();
+ const layanan=document.getElementById('layananPilihan').value;
+ const detail=document.getElementById('detail').value.trim();
+ const pesan=`Halo DTECHCREATIVE.COM! Saya ${nama}. Saya ingin memesan: ${layanan}. Detail kebutuhan: ${detail}`;
+ window.open('https://wa.me/6289530788158?text='+encodeURIComponent(pesan),'_blank','noopener');
+});
+</script>
+</body></html>
